@@ -1,5 +1,3 @@
-# CodeRiders
-
 Csapat neve: CodeRiders
 ## Tagok
 - Kerekes Krisztofer
